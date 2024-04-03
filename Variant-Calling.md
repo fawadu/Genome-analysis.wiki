@@ -13,3 +13,13 @@ Command details
 `>` - Send to a new file
 
 `WMW1184_out.bam` - name of the new file to make
+
+### Once sorted you need to index the file
+```
+samtools index WMW1184_out.bam
+```
+
+Command Details 
+`samtools` - Program to use
+`index` - index the input file
+`WMW1184_out.bam` - The sorted .bam file
