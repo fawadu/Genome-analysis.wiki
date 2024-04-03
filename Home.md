@@ -16,7 +16,7 @@ fastp --detect_adapter_for_pe --correction --html Trimming/Metagenome1.fastp.htm
 ```
 Let's break this command down a little bit:
 fastp - program name.
-*--detect_adapter_for_pe* - Detects sequencing adapters from the dataset and then removes them.
+`--detect_adapter_for_pe` - Detects sequencing adapters from the dataset and then removes them.
 --correction - This will look for sequences where the R1 and R2 overlap and then correct one base in the sequence based on the higher quality base call.
 --json Trimming/Metagenome1.fastp.json - output json file.
 --thread - use parallel processing.
