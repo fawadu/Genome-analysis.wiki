@@ -1,3 +1,7 @@
 Welcome to the Genome-analysis wiki!
-## Genome Analysis
+# Genome Analysis
+
+## Sequence and QA/QC
 https://github.com/fawadu/Genome-analysis/wiki/FastQC-file-and-Quality-filtering
+
+## Mapping read to a Reference
