@@ -40,18 +40,15 @@ samtools idxstats WMW1184_out_dedup.bam > WMW1184_coverage.txt
 
 `idxstats` - calculate stats
 
-`DBNPA_out_dedup.bam` - use the sorted and indexed .bam file
+`WMW1184_out_dedup.bam` - use the sorted and indexed .bam file
 
 `>` - send to a new file
 
-`DBNPA_coverage.txt` - name of new file
+`WMW1184_coverage.txt` - name of new file
 
 This file will have four columns
 
-
 1. The name of the contig
-
 2. The length of the contig
-
 3. The number reads mapped to that contig
 4. The number of pairs that only one read mapped to that contig
