@@ -90,4 +90,5 @@ bcftools stats WMW1184_calls.vcf > summary.txt
 ```
 Extract only SNPs
 ```
-bcftools view -v snps WMW1184_calls.vcf > WMW1184_snp.vcf```
+bcftools view -v snps WMW1184_calls.vcf > WMW1184_snp.vcf
+```
