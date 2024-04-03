@@ -52,3 +52,24 @@ This file will have four columns
 2. The length of the contig
 3. The number reads mapped to that contig
 4. The number of pairs that only one read mapped to that contig
+
+### Variant calling
+index the reference for variant calling using samtools
+samtools faidx E.coli_K12.fasta
+Variant calling
+bcftools mpileup -f E.coli_K12.fasta DBNPA_out_dedup.bam | bcftools call -mv -Ob --ploidy 1 -o DBNPA_raw.calls.bcf
+bcftools mpileup - Prepare the file for variant calling
+-f - specify the reference genome
+DBNPA_out_dedup.bam - specify the .bam file
+bcftools call - call variants
+-mv -Ob --ploidy 1 - set parameters (call variants assuming a ploidy of 1)
+-o DBNPA_raw.calls.bcf - output file in binary format
+
+Filter the variant calls
+bcftools filter --exclud 'QUAL < 30' DBNPA_raw.calls.bcf > DBNPA_calls.vcf
+Examine all of the variant calls
+less DBNPA_calls.vcf
+Summarize variants
+bcftools stats DBNPA_calls.vcf > summary.txt
+Extract only SNPs
+bcftools view -v snps DBNPA_calls.vcf > DBNPA_snp.vcf
