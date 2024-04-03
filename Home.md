@@ -1,8 +1,9 @@
 Using the gdown command we'll download the forward and reverse reads from a metagenome from my lab.
-'''
+
+```
 gdown -O genome_R1.fastq.gz --fuzzy https://drive.google.com/file/d/1oEjh3IzhnacVmvwvJ6vYH_vT2aXlrMZG/edit
 gdown -O genome_R2.fastq.gz --fuzzy https://drive.google.com/file/d/11o24LT-x2L1miJ2pEVkRBRdcOJffoQFg/edit
-'''
+```
 Once we have the files downloaded let's assess the quality of the reads.
 '''
 fastqc genome_R1.fastq.gz
