@@ -8,6 +8,7 @@ bowtie2-build GCF_000240185.1_ASM24018v2_genomic.fna GCF_Ref
 ```
 
 Command details
+
 `bowtie2-build` - command to build the indexed reference files  
 `GCF_000240185.1_ASM24018v2_genomic.fna` - Name of reference in .fasta format  
 `GCF_Ref` - name of the referenced index and where to put it  
