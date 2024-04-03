@@ -6,3 +6,5 @@ https://github.com/fawadu/Genome-analysis/wiki/FastQC-file-and-Quality-filtering
 
 ## Mapping read to a Reference
 https://github.com/fawadu/Genome-analysis/wiki/Mapping-reads-to-reference
+
+https://github.com/fawadu/Genome-analysis/wiki/Variant-Calling
