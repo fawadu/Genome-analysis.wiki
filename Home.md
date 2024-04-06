@@ -1,6 +1,9 @@
 Welcome to the Genome-analysis wiki!
 # Genome Analysis
 
+## Install Packages
+https://github.com/fawadu/Genome-analysis/wiki/Install-Packages-and-set-environment
+
 ## Sequence and QA/QC
 https://github.com/fawadu/Genome-analysis/wiki/FastQC-file-and-Quality-filtering
 
