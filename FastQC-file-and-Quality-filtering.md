@@ -1,8 +1,8 @@
-Using the gdown command we'll download the forward and reverse reads from a metagenome from my lab.
+Using the gdown command we will download the forward and reverse reads from a metagenome from my lab.
 
 ```
-gdown -O genome_R1.fastq.gz --fuzzy https://drive.google.com/file/d/1oEjh3IzhnacVmvwvJ6vYH_vT2aXlrMZG/edit
-gdown -O genome_R2.fastq.gz --fuzzy https://drive.google.com/file/d/11o24LT-x2L1miJ2pEVkRBRdcOJffoQFg/edit
+gdown -O genome_R1.fastq.gz --fuzzy <google_drive_link_for_R1>
+gdown -O genome_R2.fastq.gz --fuzzy <google_drive_link_for_R1>
 ```
 Once we have the files downloaded let's assess the quality of the reads.
 ```
@@ -12,7 +12,7 @@ fastqc genome_R2.fastq.gz
 
 Perform the Trimming
 ```
-fastp --detect_adapter_for_pe --correction --html Trimming/Metagenome1.fastp.html --json Trimming/Metagenome1.fastp.json --thread 2 --trim_front1 10 --trim_tail1 10 --trim_front2 10 --trim_tail2 10 --cut_right --cut_right_window_size 4 --cut_right_mean_quality 20 -i Metagenome_R1.fastq.gz -I Metagenome_R2.fastq.gz -o Trimming/Metagenome_R1_trimmed.fastq.gz -O Trimming/Metagenome_R2_trimmed.fastq.gz --unpaired1 Trimming/Metagenome_R1_unpaired_trimmed.fastq.gz
+fastp --detect_adapter_for_pe --correction --html genome.fastp.html --json genome.fastp.json --thread 2 --trim_front1 10 --trim_tail1 10 --trim_front2 10 --trim_tail2 10 --cut_right --cut_right_window_size 4 --cut_right_mean_quality 20 -i genome_R1.fastq.gz -I genome_R2.fastq.gz -o genome_R1_trimmed.fastq.gz -O genome_R2_trimmed.fastq.gz --unpaired1 genome_R1_unpaired_trimmed.fastq.gz
 ```
 Let's break this command down a little bit:  
 `fastp` - program name.  
@@ -32,4 +32,4 @@ Let's break this command down a little bit:
 `-o` - output for read1.  
 `-O` - output for read2.  
 `--unpaired1` - output for read1 where a read2 sequence was removed.  
-`--html Trimming/Metagenome1.fastp.html` - Output html file with quality statistics.  
+`--html genome.fastp.html` - Output html file with quality statistics.  
