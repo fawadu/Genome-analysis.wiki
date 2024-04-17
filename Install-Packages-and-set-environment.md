@@ -13,5 +13,9 @@ source ~/.bashrc
 
 ### Install Packages for Genome analysis
 ```
-mamba create -n Applied_Genomics -c bioconda -c conda-forge gdown fastqc fastp bowtie2 samtools bcftools megahit quast muscle prokka
+mamba create -n env_name -c bioconda -c conda-forge <package_name>
+```
+### To update further Packages later
+```
+mamba install -n env_name -c bioconda -c conda-forge <package_name>
 ```
