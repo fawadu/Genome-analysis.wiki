@@ -92,3 +92,51 @@ Extract only SNPs
 ```
 bcftools view -v snps WMW1184_calls.vcf > WMW1184_snp.vcf
 ```
+
+```
+bcftools consensus -f reference.fa -o consensus.fa variants.vcf
+```
+
+```
+kraken2 - confirmation if klebsella, select +2 database
+```
+
+```
+convert kraken command 
+```
+
+```
+proka to annotate the consensus.fa
+```
+
+```
+staramr search -o out --pointfinder-organism Klebsiella *.fasta
+```
+
+```
+Open Point finder and check the genes that have mutations
+```
+
+```
+compare the mutated gene name with prokka by searching in the file
+```
+
+```
+confirm the mutation and copy the sequence of mutated gene from prokka and wild from NCBI
+```
+
+```
+build the structure for both wild and mutated sequences (pymol, swissprot, swift, polyfan)
+```
+
+```
+structural comparison
+```
+
+```
+use consensus sequences and add the reference sequences, run mafft
+```
+
+```
+Build tree
+```
